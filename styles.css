@@ -1,0 +1,67 @@
+:root {
+}
+label {
+display: block;
+margin-bottom: 10px;
+font-weight: 500;
+}
+
+
+input, textarea {
+width: 100%;
+padding: 10px;
+border: 1px solid #ddd;
+border-radius: 6px;
+margin-top: 5px;
+}
+
+
+.form-actions {
+display: flex;
+gap: 10px;
+margin-top: 15px;
+}
+
+
+.form-actions button {
+padding: 10px 16px;
+border-radius: 8px;
+border: 0;
+background: var(--accent);
+color: #fff;
+font-weight: bold;
+cursor: pointer;
+transition: background 0.2s;
+}
+
+
+.form-actions button:hover {
+background: var(--accent-dark);
+}
+
+
+.message {
+margin-top: 12px;
+font-weight: bold;
+color: var(--accent-dark);
+}
+
+
+.site-footer {
+padding: 20px 0;
+text-align: center;
+color: var(--muted);
+background: #fff3e0;
+margin-top: 40px;
+}
+
+
+@media (max-width: 480px) {
+.site-header h1 {
+font-size: 22px;
+}
+.logo {
+width: 60px;
+height: 60px;
+}
+}

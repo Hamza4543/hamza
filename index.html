@@ -1,0 +1,51 @@
+<!doctype html>
+<h2>صندوق متوسط</h2>
+<p class="price">100,000 ل.س</p>
+<p>مفاجآت أكبر ومحتوى مميز.</p>
+
+<div class="controls">
+<label>كمية: <input type="number" value="1" min="1" data-size="100" class="qty" /></label>
+<button class="add-btn" data-size="100">أطلب الآن</button>
+</div>
+</article>
+
+
+<article class="card">
+<h2>صندوق كبير</h2>
+<p class="price">150,000 ل.س</p>
+<p>أفضل قيمة ومفاجآت فاخرة.</p>
+<div class="controls">
+<label>كمية: <input type="number" value="1" min="1" data-size="150" class="qty" /></label>
+<button class="add-btn" data-size="150">أطلب الآن</button>
+</div>
+</article>
+</section>
+
+
+<section id="order-section" class="order-section hidden">
+<h2>📦 استمارة الطلب</h2>
+<form id="order-form">
+<input type="hidden" id="boxSize" name="boxSize" />
+<label>الاسم الكامل: <input type="text" id="name" required /></label>
+<label>الهاتف: <input type="text" id="phone" required /></label>
+<label>العنوان: <input type="text" id="address" required /></label>
+<label>الكمية: <input type="number" id="quantity" min="1" value="1" required /></label>
+<label>ملاحظات (اختياري): <textarea id="notes"></textarea></label>
+<div class="form-actions">
+<button type="submit">إرسال الطلب ✨</button>
+<button type="button" id="cancel">إلغاء</button>
+</div>
+</form>
+<div id="message" class="message"></div>
+</section>
+</main>
+
+
+<footer class="site-footer">
+<div class="container">© 2025 Mango Box — كل الحقوق محفوظة</div>
+</footer>
+
+
+<script src="app.js"></script>
+</body>
+</html>
